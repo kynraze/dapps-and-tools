@@ -1,18 +1,18 @@
 {
   "chains/realio/districts": {
-    "lastOk": "2026-11-30T16:38:38.462Z",
+    "lastOk": "2026-12-01T23:32:41.803Z",
     "failingSince": null
   },
   "chains/realio/freehold": {
-    "lastOk": "2026-11-30T16:38:38.462Z",
+    "lastOk": "2026-12-01T23:32:41.803Z",
     "failingSince": null
   },
   "chains/realio/liquid-mining-fund": {
-    "lastOk": "2026-11-30T16:38:38.462Z",
+    "lastOk": "2026-12-01T23:32:41.803Z",
     "failingSince": null
   },
   "chains/realio/realio-network-app": {
-    "lastOk": "2026-11-30T16:38:38.462Z",
+    "lastOk": "2026-12-01T23:32:41.803Z",
     "failingSince": null
   }
 }
